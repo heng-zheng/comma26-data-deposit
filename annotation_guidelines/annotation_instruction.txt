@@ -1,0 +1,56 @@
+Definition and summary: 
+
+A legal proposition (LP) is a contestable, normative legal claim advanced by a party that frames an issue in a way that invites judicial evaluation.  LPs should be contestable so that a reasonable judge could challenge, question, or disagree.
+
+Party framing should be preserved. Do not summarize propositions.
+
+It should be atomic: each proposition addresses one issue, and it should be subject to debate; that is, a judge can agree, disagree, or maintain a neutral position on the proposition.  If a judge can agree with part of the proposition but not the other part, then the proposition shall be split into two or more propositions. 
+
+LP Extraction Checklist 
+1.  Is it a Proper LP?
+☐ Is this a normative legal claim (not merely descriptive)?
+☐ Is it framed as a party’s argument (not neutralized)?
+☐ Could a reasonable judge accept or reject it as a whole (not in parts)?
+2. Atomicity 
+☐ The LP expresses a single contestable judgment
+☐ A judge cannot agree with part and reject part without rewriting the claim
+☐ Contains only one principal rationale or ground
+☐ If multiple rationales appear, they are:
+o ☐ Logically inseparable (e.g., jointly necessary; X is constitutional because B and C), then keep it as one to preserve the original inferential relationship, or
+o ☐ Split into separate LPs
+☐ No hidden conjunctions that create partial agreement problems (e.g., when the statement is X is constitutional because B or C) then, split it into X is constitutional because B; X is constitutional because C.
+3. Scope Control
+☐ Avoids ultimate/dispositive conclusions that are not contestable (e.g., first amendment protects freedom of speech), then excluded due to universally acceptable agreement)
+☐ Do not state intermediate argumentative steps unless they are stated by the parties.
+☐ Does not over-claim beyond the party’s position
+☐ Preserves party framing
+☐ Retains policy/value/impact reasoning if used as support
+4. Facts 
+
+☐ Includes only non-adjudicative (general) facts
+☐ Excludes case-specific factual determinations
+☐ Removes party admissions
+5. Logical Structure & Splitting
+☐ Split whenever a judge could independently accept one premise but not another
+☐ For “A because B or C” → split into:
+o ☐ A because B
+o ☐ A because C
+☐ For “A because B and C”:
+o ☐ Keep together only if B and C function as a single inseparable rationale
+o ☐ Otherwise split into distinct LPs
+☐ Add clarifying language after splitting if needed
+6. Citations
+☐ Remove citations used only as authority support
+☐ Keep citations embedded in reasoning (e.g., “under Case A…”)
+7. Clean Formulation
+☐ Removes rhetorical transitions and fillers (e.g., and, moreover, furthermore, indeed, etc.)
+☐ Removes rhetorical evaluations (e.g., “for good reason”, “to be sure”)
+☐ Removes concession hypotheticals (e.g., “even if…”)
+☐ Reads as a clear, standalone claim
+8. Avoid Weak LPs
+☐ Not a universally accepted baseline principle
+☐ Not duplicative
+9. Deduplication
+☐ Merge only if LPs express the same contestable judgment
+☐ Keep separate if they rely on different reasoning paths
+
