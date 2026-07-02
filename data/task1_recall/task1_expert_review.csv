@@ -1,4 +1,4 @@
-﻿brief_uid,brief_role,case_group,reference_lp_id,expert_model_code,rank_within_model,expert_match_decision (yes or no)
+﻿brief_uid,brief_role,case_group,reference_lp_id,expert_model_code,rank_within_model,expert_match_decision
 24-154-petitioners,petitioner,24-154,24-154-petitioners_goldlp_007,C,1,no
 24-154-petitioners,petitioner,24-154,24-154-petitioners_goldlp_007,C,2,no
 24-154-petitioners,petitioner,24-154,24-154-petitioners_goldlp_007,C,3,no

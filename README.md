@@ -27,7 +27,7 @@ comma26-data-deposit/
 | `data/intermediate_pipeline_outputs/gold_reference_cleaned.csv` | 184 | `reference_lp_id`, `case_group`, `brief_uid`, `brief_role`, `para_uid`, `para_id` |
 | `data/intermediate_pipeline_outputs/gold_vs_model_embedding.csv` | 1656 | `case_group`, `brief_uid`, `brief_role`, `reference_lp_id`, `gold_para_uid`, `gold_para_id`, `model_code`, `model_name`, `raw_lp_id`, `similarity_score`, `rank_within_model` |
 | `data/intermediate_pipeline_outputs/model_lp_candidates.csv` | 673 | `raw_lp_id`, `case_group`, `case_id`, `brief_uid`, `brief_role`, `chunk_id`, `model_name`, `model_code`, `prompt_version`, `evidence_para_ids_joined` |
-| `data/task1_recall/task1_expert_review.csv` | 1656 | `brief_uid`, `brief_role`, `case_group`, `reference_lp_id`, `expert_model_code`, `rank_within_model`, `expert_match_decision (yes or no)` |
+| `data/task1_recall/task1_expert_review.csv` | 1656 | `brief_uid`, `brief_role`, `case_group`, `reference_lp_id`, `expert_model_code`, `rank_within_model`, `expert_match_decision` |
 | `data/task2_revision_burden/task2_revision_annotation_annotator_a.csv` | 391 | `task2_item_id`, `case_group`, `brief_role`, `chunk_id`, `model_code`, `evidence_para_ids_joined`, `decision (Accept, Revise, Reject) ` |
 | `data/task2_revision_burden/task2_revision_annotation_annotator_b.csv` | 391 | `task2_item_id`, `case_group`, `brief_role`, `chunk_id`, `model_code`, `evidence_para_ids_joined`, `decision (accept, reject, revise)` |
 | `data/task3_time_efficiency/task3_paragraph_missed_coverage_blinded.csv` | 1 | `case_group`, `case_id`, `brief_uid`, `brief_role`, `para_id` |
